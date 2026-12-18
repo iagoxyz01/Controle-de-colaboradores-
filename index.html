@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gestor de Colaboradores | LDMT 1</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sidebar">
+<div class="brand"><div class="brand-icon">G</div><div><strong>gestor<span>.</span></strong><small>DE COLABORADORES</small></div></div>
+<div class="side-caption">OPERAÇÕES</div><h3>Supervisão LDMT 1</h3><p>Aracaju e Itabaiana · SE</p>
+<nav id="menu"><button class="active" data-page="painel">▦ &nbsp; Painel</button><button data-page="colaboradores">♙ &nbsp; Colaboradores</button><button data-page="equipes">♧ &nbsp; Equipes</button><button data-page="importacao">⇪ &nbsp; Importação</button><button data-page="historico">◷ &nbsp; Histórico</button><button data-page="acesso">♙ &nbsp; Acesso</button></nav>
+<div class="side-bottom"><strong>Ambiente de demonstração</strong><small>Dados salvos neste navegador.</small><small>Não insira dados pessoais reais em repositórios públicos.</small></div>
+</aside>
+<main><header class="topbar"><div>Gestão de pessoas <span>/</span> <strong id="crumb">Painel</strong></div><div class="top-right"><span class="private">● Ambiente local</span><div class="avatar">AD</div></div></header>
+<div class="main-content">
+<section id="painel" class="page active"><div class="eyebrow">VISÃO GERAL</div><div class="heading-row"><div><h1>Painel de gestão</h1><p>Acompanhe a distribuição da força de trabalho e das equipes operacionais.</p></div><div class="actions"><button class="btn secondary" data-export>↓ Exportar CSV</button><button class="btn primary" data-new>＋ Novo colaborador</button></div></div><div class="metrics" id="metrics"></div><div class="section-heading"><h2>Distribuição de colaboradores</h2><span>Indicadores clicáveis</span></div><div class="split"><article class="panel"><h3>Por unidade</h3><div id="units"></div></article><article class="panel"><h3>Por equipe</h3><div id="teams"></div></article></div><article class="panel"><h3>Equipes por município</h3><div class="table-scroll" id="matrix"></div></article><article class="panel"><h3>Por cargo</h3><div id="roles"></div></article></section>
+<section id="colaboradores" class="page"><div class="eyebrow">CADASTRO E CONSULTA</div><div class="heading-row"><div><h1>Colaboradores</h1><p>Encontre, organize e mantenha os cadastros da equipe.</p></div><div class="actions"><button class="btn secondary" data-export>↓ Exportar resultados</button><button class="btn primary" data-new>＋ Novo colaborador</button></div></div>
+<div class="panel filters"><input id="search" placeholder="Busque por nome, matrícula, sigla ou cargo..."/><p class="hint">Use ponto e vírgula (;) para buscar vários colaboradores de uma vez.</p><div class="filter-grid"><label>Unidade<select id="f-unit"><option value="">Todas</option></select></label><label>Equipe<select id="f-team"><option value="">Todas</option></select></label><label>Localidade<select id="f-city"><option value="">Todas</option></select></label><label>Situação<select id="f-status"><option value="">Todas</option><option>Ativo</option><option>Inativo</option></select></label><label>Cargo<select id="f-role"><option value="">Todos</option></select></label></div><div class="actions"><button id="clear" class="btn secondary">Limpar filtros</button></div></div>
+<div class="heading-row results-heading"><div><h2 id="results-title">Resultados</h2><p id="results-sub"></p></div><div class="actions"><button class="btn secondary" id="view-table">Tabela</button><button class="btn secondary" id="view-cards">Cartões</button></div></div><div id="people-results"></div></section>
+<section id="equipes" class="page"><div class="eyebrow">ESTRUTURA ORGANIZACIONAL</div><h1>Equipes e unidades</h1><p>Visão operacional por equipe e unidade.</p><div id="team-cards" class="team-grid"></div></section>
+<section id="importacao" class="page"><div class="eyebrow">DADOS</div><h1>Importação de planilhas</h1><p>Importe um CSV exportado do Excel e revise os registros antes de adicionar.</p><article class="panel"><h3>Selecionar arquivo CSV</h3><p>Colunas aceitas: nome, matricula, unidade, equipe, localidade, cargo, sigla, email_empresa. Matrículas existentes serão ignoradas.</p><input type="file" id="csv-file" accept=".csv,text/csv"><div id="import-preview"></div></article><article class="panel"><h3>Privacidade</h3><p>Os dados ficam no armazenamento local do navegador. Não há sincronização entre computadores, autenticação real ou banco compartilhado.</p></article></section>
+<section id="historico" class="page"><div class="eyebrow">AUDITORIA LOCAL</div><h1>Histórico de alterações</h1><p>Atividades realizadas neste navegador.</p><div id="history"></div></section>
+<section id="acesso" class="page"><div class="eyebrow">PERMISSÕES</div><h1>Acesso e segurança</h1><article class="panel"><h3>Modo de demonstração</h3><p>Esta versão estática não oferece autenticação corporativa nem separação segura de perfis. Todos os usuários que acessarem o site podem usar suas funções locais.</p><p>Para operação real com dados de funcionários, será necessário um backend autorizado, armazenamento compartilhado e controle de acesso no servidor.</p></article></section>
+<footer>Gestor de Colaboradores · Supervisão de Manutenção LDMT 1 · Protótipo estático</footer>
+</div></main></div>
+<div id="modal-root"></div><div id="toast" role="status" aria-live="polite"></div>
+<script src="./app.js"></script>
+</body></html>
